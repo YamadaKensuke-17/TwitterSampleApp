@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="TweetCell" rowHeight="116" id="KGk-i7-Jjw" customClass="TweetTableViewCell" customModule="TwitterSampleApp">
+            <rect key="frame" x="0.0" y="0.0" width="449" height="116"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM" customClass="TweetTableViewCell" customModule="TwitterSampleApp" customModuleProvider="target">
+                <rect key="frame" x="0.0" y="0.0" width="449" height="116"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="username" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hS4-Zx-HlI">
+                        <rect key="frame" x="20" y="10" width="80" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="80" id="3pO-9d-GBs"/>
+                            <constraint firstAttribute="height" constant="20" id="VWG-Ik-DSo"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="date" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mL9-gE-XYY">
+                        <rect key="frame" x="110" y="10" width="120" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="LK8-yZ-Q5S"/>
+                            <constraint firstAttribute="width" constant="120" id="ynr-VD-Hr5"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XQs-6n-g7O">
+                        <rect key="frame" x="369" y="10" width="60" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="0ip-Zu-rXB"/>
+                            <constraint firstAttribute="width" constant="60" id="oOq-vT-3hu"/>
+                        </constraints>
+                        <state key="normal" title="Button"/>
+                        <buttonConfiguration key="configuration" style="plain" title="delete">
+                            <fontDescription key="titleFontDescription" type="system" pointSize="10"/>
+                        </buttonConfiguration>
+                        <connections>
+                            <action selector="deleteButtonTapped:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="Cbp-6F-f1O"/>
+                        </connections>
+                    </button>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WYu-Ka-8eM">
+                        <rect key="frame" x="299" y="10" width="60" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="60" id="1eR-EP-KpJ"/>
+                            <constraint firstAttribute="height" constant="20" id="v9A-YP-n10"/>
+                        </constraints>
+                        <state key="normal" title="Button"/>
+                        <buttonConfiguration key="configuration" style="plain" title="edit">
+                            <fontDescription key="titleFontDescription" type="system" pointSize="10"/>
+                        </buttonConfiguration>
+                        <connections>
+                            <action selector="editButtonTapped:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="hag-yB-AMr"/>
+                        </connections>
+                    </button>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="tweet" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VtO-1F-WPL">
+                        <rect key="frame" x="20" y="40" width="419" height="66"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="mL9-gE-XYY" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="C30-6B-sYc"/>
+                    <constraint firstItem="VtO-1F-WPL" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="Erx-y4-Ft2"/>
+                    <constraint firstAttribute="trailing" secondItem="VtO-1F-WPL" secondAttribute="trailing" constant="10" id="EwD-A9-ktJ"/>
+                    <constraint firstItem="XQs-6n-g7O" firstAttribute="leading" secondItem="WYu-Ka-8eM" secondAttribute="trailing" constant="10" id="Lux-z0-i9l"/>
+                    <constraint firstItem="mL9-gE-XYY" firstAttribute="leading" secondItem="hS4-Zx-HlI" secondAttribute="trailing" constant="10" id="Mk7-hg-thR"/>
+                    <constraint firstAttribute="bottom" secondItem="VtO-1F-WPL" secondAttribute="bottom" constant="10" id="P0s-8Z-APp"/>
+                    <constraint firstAttribute="trailing" secondItem="XQs-6n-g7O" secondAttribute="trailing" constant="20" id="Rob-TT-PQa"/>
+                    <constraint firstItem="VtO-1F-WPL" firstAttribute="top" secondItem="hS4-Zx-HlI" secondAttribute="bottom" constant="10" id="TQx-kw-NGP"/>
+                    <constraint firstItem="hS4-Zx-HlI" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="VCa-gZ-LKL"/>
+                    <constraint firstItem="hS4-Zx-HlI" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="amo-uA-4rI"/>
+                    <constraint firstItem="WYu-Ka-8eM" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="dF2-Vv-E5t"/>
+                    <constraint firstItem="XQs-6n-g7O" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="lMe-bz-XxX"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="dateLabel" destination="mL9-gE-XYY" id="bbp-BC-j7Z"/>
+                <outlet property="deleteButton" destination="XQs-6n-g7O" id="S5B-ko-MvD"/>
+                <outlet property="editButton" destination="WYu-Ka-8eM" id="4QM-a2-K9x"/>
+                <outlet property="tweetLabel" destination="VtO-1F-WPL" id="cTx-UZ-Mtd"/>
+                <outlet property="usernameLable" destination="hS4-Zx-HlI" id="FIn-X0-rDj"/>
+            </connections>
+            <point key="canvasLocation" x="-173.2824427480916" y="27.464788732394368"/>
+        </tableViewCell>
+    </objects>
+</document>
