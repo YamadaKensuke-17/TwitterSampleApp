@@ -16,6 +16,10 @@ class NewTweetViewController: UIViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
+        let tapGesture = UITapGestureRecognizer(target: self, action: #selector(dismissKeyboard))
+        tapGesture.cancelsTouchesInView = false
+        view.addGestureRecognizer(tapGesture)
+        
         tweetTextView.layer.borderColor = UIColor.lightGray.cgColor
         tweetTextView.layer.borderWidth = 1.0
         tweetTextView.layer.cornerRadius = 6.0
@@ -35,6 +39,10 @@ class NewTweetViewController: UIViewController {
             target: self,
             action: #selector(postTapped)
         )
+    }
+    
+    @objc private func dismissKeyboard() {
+        view.endEditing(true) // ← これで UITextField も UITextView も両方閉じる
     }
     
     @objc func cancelTapped() {
