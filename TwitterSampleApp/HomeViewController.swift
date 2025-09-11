@@ -17,8 +17,11 @@ class HomeViewController: UIViewController, UITableViewDataSource, UITableViewDe
     override func viewDidLoad() {
         super.viewDidLoad()
         configureButton()
+        
         let nib = UINib(nibName: "TweetTableViewCell", bundle: nil)
-        tableView.register(nib, forCellReuseIdentifier: "TweetCell")
+        tableView.register(nib, forCellReuseIdentifier: "TweetTableViewCell")
+        tableView.rowHeight = UITableView.automaticDimension
+        tableView.estimatedRowHeight = 100
         
         tableView.dataSource = self
         tableView.delegate = self
@@ -33,7 +36,7 @@ class HomeViewController: UIViewController, UITableViewDataSource, UITableViewDe
     }
     
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        let cell = tableView.dequeueReusableCell(withIdentifier: "TweetCell", for: indexPath) as! TweetTableViewCell
+        let cell = tableView.dequeueReusableCell(withIdentifier: "TweetTableViewCell", for: indexPath) as! TweetTableViewCell
         let tweet = tweets[indexPath.row]
         cell.usernameLable.text = tweet.username //cell.configure(tweet: tweet)
         cell.tweetLabel.text = tweet.body        //cell.configure(tweet: tweet)
